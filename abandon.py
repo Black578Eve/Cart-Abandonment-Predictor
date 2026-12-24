@@ -48,7 +48,7 @@ st.write("Precision:", precision_score(y_test, y_pred))
 st.write("Recall:", recall_score(y_test, y_pred))
 st.write("F1 Score:", f1_score(y_test, y_pred))
 
-st.divider()
+
 
 st.subheader("🧑 Predict for a New Customer")
 
